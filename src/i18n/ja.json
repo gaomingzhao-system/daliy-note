@@ -1,0 +1,17 @@
+{
+  "nav.home": "ホーム",
+  "nav.about": "アバウト",
+  "nav.tags": "タッグ",
+  "nav.navigation": "ナビゲーション",
+
+  "tags.title": "タッグス",
+  "index.title": "ブログス",
+  "index.latestPosts": "最近の投稿",
+
+  "published": "レリーズ オン",
+  "minutes": "分くらい",
+  "share": "シェア",
+  "index": "索引",
+  "relatedPosts": "関連するポスト",
+  "noRelatedPosts": "似てるポストは見つかりません :("
+}
